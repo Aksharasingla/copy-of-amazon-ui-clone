@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Amazon UI Clone",
+  "description": "A feature-rich Amazon clone built with React, Tailwind CSS, and Context API. It includes product listings, search/filtering, detailed views, a persistent cart, checkout, and mock authentication.",
+  "requestFramePermissions": []
+}
